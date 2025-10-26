@@ -1,7 +1,7 @@
-# Notes on the Project for Creating a "VizDoom Visual Learning Environment"
+# Notes on the Project for Creating a "ViZDoom Visual Learning Environment"
 
 <img width="400" height="100" alt="image" src="https://github.com/user-attachments/assets/698ac60f-afa5-4d41-94eb-265f32ae5551" align-text = "center" /> <br>
-*Image credit to [VizDOOM](https://vizdoom.cs.put.edu.pl/)* <br><br>
+*Image credit to [ViZDOOM](https://vizdoom.cs.put.edu.pl/)* <br><br>
 
 This compilation of notes serves as research and as a simple baseline for project development. This is NOT going to be the final product. Information about this can be found through the [Product Specification]() as a formal product definition.
 
@@ -15,9 +15,9 @@ A key difficulty in developing CNN based computer vision systems is managing how
 
 In psychology research, any new visual processing strategy that affords an additional visual processing performance improvement, say 3%, is considered to be a worthwhile mechanism to study. Accordingly, designing effective test strategies which can evaluate subtle visual processing improvements has become a significant challenge in evaluating visual processing innovations effectively.
 
-This project proposes to tackle the issue of effective evaluation of visual processing algorithms and systems within the VisDoom environment. [VisDoom](http://vizdoom.cs.put.edu.pl/) has been designed to allow vision researchers to construct visual spaces/tasks and navigate these, within the context of the classic computer game Doom.
+This project proposes to tackle the issue of effective evaluation of visual processing algorithms and systems within the ViZDoom environment. [ViZDoom](http://vizdoom.cs.put.edu.pl/) has been designed to allow vision researchers to construct visual spaces/tasks and navigate these, within the context of the classic computer game Doom.
 
-This project aims to develop a vision system evaluation suite within a VisDoom environment supporting a range of game playing scenarios relevant to evaluating specific visual characteristics such as recognition, hand-eye interaction, egomotion estimation, to name a few. Therefore, it will be necessary to both develop the VisDoom test scenario and also a vision system capable of undertaking a range of visual processing tasks required to evaluate the implemented VisDoom scenario. If an alternative improved visual game playing environment is identified, this would be an acceptable alternative to VisDoom.
+This project aims to develop a vision system evaluation suite within a ViZDoom environment supporting a range of game playing scenarios relevant to evaluating specific visual characteristics such as recognition, hand-eye interaction, egomotion estimation, to name a few. Therefore, it will be necessary to both develop the ViZDoom test scenario and also a vision system capable of undertaking a range of visual processing tasks required to evaluate the implemented ViZDoom scenario. If an alternative improved visual game playing environment is identified, this would be an acceptable alternative to ViZDoom.
 
 ---
 
@@ -41,11 +41,11 @@ Each of these can now be broken down into sections:
 <br>
 
 
-## 1. Develop the VizDoom Test Scenarios (The Evaluation Suite)
+## 1. Develop the ViZDoom Test Scenarios (The Evaluation Suite)
 
 This part requires making simple, focused scenarios to test **one specific visual skill at a time**. The goal is to create a controlled experiment and as such the levels must be designed in this way. 
 
-In previous projects, the examples given in the project description have already been evaluated, to an extent, using the game scenarios that have been provided by VizDoom. Below will expand on the examples given in the project description, and then provide other cases that could be tested:
+In previous projects, the examples given in the project description have already been evaluated, to an extent, using the game scenarios that have been provided by ViZDoom. Below will expand on the examples given in the project description, and then provide other cases that could be tested:
 
 
 ### Project Examples
@@ -67,7 +67,7 @@ In previous projects, the examples given in the project description have already
     - **How This is Measurable**: Record the time it takes the model to find the Cacodemon. Positive rewards could come from finding the enemy within a certain time-frame and giving negative rewards thereafter, and also positive rewards for shooting the cacodemon and negative rewards for shooting anything else. An extension to this task could be to add visual occlusion, such as changing lighting conditions and adding other visual clutter such as items, artwork (and other sprites), etc....
 
 
-    - **VizDoom Example**: Unclear, but perhaps `deathmatch.wad` or `defend_the_center.wad` could be used as inspiration.
+    - **ViZDoom Example**: Unclear, but perhaps `deathmatch.wad` or `defend_the_center.wad` could be used as inspiration.
 
 
 <br><br>
@@ -85,7 +85,7 @@ In previous projects, the examples given in the project description have already
 
     - **How to Measure Success**: In this scenario, our metric here would involve shooting accuracy, which we'd calculate from something along the lines of (`shots_hit` / `shots_missed`). Expanding this section could involve introducing a new AI model to test for improved accuracy or making the Imp's movements unpredictable and testing how well the model performs. In this case, our positive reward is `shots_hit` and the negative reward `shots_missed`. 
 
-    - **VizDoom Example**: This is similar to that which has been setup in VizDoom's [GitHub](https://github.com/Farama-Foundation/ViZDoom/tree/master/scenarios) under `basic.py` which can be used as inspiration.
+    - **ViZDoom Example**: This is similar to that which has been setup in ViZDoom's [GitHub](https://github.com/Farama-Foundation/ViZDoom/tree/master/scenarios) under `basic.py` which can be used as inspiration.
 
 
 <br><br>
@@ -195,7 +195,7 @@ Simply, this part involves the creation of the AI model in which we want to play
 
 3. **The Decision Policy**: This part is based on the features that have been extracted by the CNN. It is another part of the network responsible for selecting which action is best (this is often referred to as a ***policy network***), and outputting the chosen command. 
 
-4. **The Learning**: The model will learn through trial and error, in iterations VizDoom refers to as ***episodes***. Reinforcement learning achieves this by providing the model with positive and negative rewards, with the goal of trying to get as many positive rewards as possible. These have been outlined in each example above, to give an idea of where these rewards are issued to the model. 
+4. **The Learning**: The model will learn through trial and error, in iterations ViZDoom refers to as ***episodes***. Reinforcement learning achieves this by providing the model with positive and negative rewards, with the goal of trying to get as many positive rewards as possible. These have been outlined in each example above, to give an idea of where these rewards are issued to the model. 
 
 ---
 
@@ -265,7 +265,7 @@ Simply, this part involves the creation of the AI model in which we want to play
 
 ## 3. The Conclusion: How to Experiment
 
-This project would be trying to prove the usefulness of AI agents for effective evaluation of visual systems. Specifically, this project is testing the usefulness of the VizDoom environment in providing a suitable testing platform. 
+This project would be trying to prove the usefulness of AI agents for effective evaluation of visual systems. Specifically, this project is testing the usefulness of the ViZDoom environment in providing a suitable testing platform. 
 
 To conduct the experiment, we would take the following approach:
 
