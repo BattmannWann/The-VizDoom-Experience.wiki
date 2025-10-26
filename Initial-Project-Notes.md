@@ -9,7 +9,7 @@ This compilation of notes serves as research and as a simple baseline for projec
 
 ## Project Description
 
-This project was proposed and supervised by [Dr. Jan Paul Siebert](https://www.gla.ac.uk/schools/computing/staff/paulsiebert/).
+This project was proposed and supervised by [Dr. Gerardo Aragon Camarasa](https://www.gla.ac.uk/schools/computing/staff/gerardoaragoncamarasa/#/)
 
 A key difficulty in developing CNN based computer vision systems is managing how to test and train visual systems. When a new visual processing strategy is being developed, testing this effectively is extremely challenging: often standard image tests, such as classifying image datasets, fail to test key innovations effectively.
 
