@@ -50,7 +50,7 @@ Why is this necessary? With a normal ReLU, negative values are 0, which means la
 
 Squashes in inputs to be outputs between 0 and 1, in terms of calculating probabilities for multiclass problems. This is the difference between using this and the sigmoid, which is typically more for binary classification problems. 
 
-## Activatiomn Functions in Code
+## Activation Functions in Code
 
 There are two approaches to using activation functions:
 
