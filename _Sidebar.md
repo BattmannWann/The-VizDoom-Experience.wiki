@@ -18,3 +18,5 @@
 - [CNNs in PyTorch](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/Convolutional-Neural-Networks-(in-PyTorch))
 
 - [Saving Models in PyTorch](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/Saving-Models-in-PyTorch)
+
+- [Softmax and Cross Entropy in PyTorch](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/The-'Softmax'-and-'Cross-Entropy')
