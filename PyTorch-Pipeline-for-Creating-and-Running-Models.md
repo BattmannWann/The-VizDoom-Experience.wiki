@@ -380,4 +380,6 @@ with torch.no_grad():
     
     Accuracy = 0.8860
     
+---
 
+The notebook for this can be found here: [Pytorch_Basic_Pipeline.ipynb](https://github.com/user-attachments/files/23308436/Pytorch_Basic_Pipeline.ipynb)
