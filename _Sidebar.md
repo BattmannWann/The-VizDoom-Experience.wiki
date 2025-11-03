@@ -12,3 +12,5 @@
 - [Activation Functions](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/Activation-Functions)
 
 - [PyTorch Dataset and Dataloader Classes](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/Using-Datasets-and-Dataloader-in-PyTorch)
+
+- [CNNs in PyTorch](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/Convolutional-Neural-Networks-(in-PyTorch))
