@@ -9,4 +9,4 @@
 
 - [Basic PyTorch Pipeline for Creating and Running Models](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/PyTorch-Pipeline-for-Creating-and-Running-Models)
 
--
+- [Activation Functions](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/Activation-Functions)
