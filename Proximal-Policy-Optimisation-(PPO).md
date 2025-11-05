@@ -185,3 +185,11 @@ In contrast to discrete action policies that output the action choice probabilit
 ### PPO Summary:
 
 > **PPO is a state of the art policy gradient method, where the algorithm has the stability and reliability of TRPO while being significantly simpler to implement, requiring only a few tweaks to vanilla policy gradient methods. Additionally, it can be used for a variety of RL tasks**
+
+---
+
+## Examples:
+
+- [RL Adventure 2 PPO](https://github.com/higgsfield-ai/higgsfield/blob/main/higgsfield/rl/rl_adventure_2/3.ppo.ipynb)
+
+- [Stable Baselines 3 GitHub Repository](https://github.com/DLR-RM/stable-baselines3?tab=readme-ov-file#example)
