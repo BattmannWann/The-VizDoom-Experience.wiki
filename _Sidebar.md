@@ -1,9 +1,11 @@
-**Home Page**
+# Home Page
 
 - [Welcome to the Wiki](https://github.com/BattmannWann/The-VizDoom-Experience/wiki)
 - [Initial Project Notes](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/Initial-Project-Notes)
 
-**Developer Notes**
+# Developer Notes
+
+## PyTorch
 
 - [PyTorch Basics](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/PyTorch-Basics)
 
@@ -20,3 +22,7 @@
 - [Saving Models in PyTorch](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/Saving-Models-in-PyTorch)
 
 - [Softmax and Cross Entropy in PyTorch](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/The-'Softmax'-and-'Cross-Entropy')
+
+## DOOM Map Making
+
+- [Useful Links and Resources](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/Making-DOOM-Maps)
