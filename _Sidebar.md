@@ -5,7 +5,7 @@
 
 # Developer Notes
 
-## PyTorch
+### PyTorch
 
 - [PyTorch Basics](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/PyTorch-Basics)
 
@@ -23,6 +23,6 @@
 
 - [Softmax and Cross Entropy in PyTorch](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/The-'Softmax'-and-'Cross-Entropy')
 
-## DOOM Map Making
+### DOOM Map Making
 
 - [Useful Links and Resources](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/Making-DOOM-Maps)
