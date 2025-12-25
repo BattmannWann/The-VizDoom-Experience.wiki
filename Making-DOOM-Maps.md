@@ -10,9 +10,9 @@ Below is a curated list of resources for reference when creating maps in DOOM. T
 
 - [Official ViZDoom Documentation](https://vizdoom.farama.org/environments/creating_custom/)
 
-- [Slade3 Website](https://slade.mancubus.net/index.php?page=downloads)
+- [Slade3 Website](https://slade.mancubus.net/index.php?page=downloads): This project has not used SLADE3
 
-- [Doom Builder](http://www.doombuilder.com/index.php?p=downloads)
+- [Doom Builder](http://www.doombuilder.com/index.php?p=downloads): This project used UltimateDoomBuilder, where a link is provided on this page
 
 - [How to use ACS Scripting Language](https://zdoom.org/wiki/ACS)
 
