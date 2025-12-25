@@ -19,6 +19,8 @@ Below is a curated list of resources for reference when creating maps in DOOM. T
 - [Understanding Console Variables in DOOM](https://zdoom.org/wiki/CVARs)
 
 - [Understanding Console Commands in DOOM](https://zdoom.org/wiki/CCMDs)
+
+- [ZDoom](https://zdoom.org/downloads): Useful software packages that provide modern DOOM game support and rendering. This project has utilised the Windows GZDoom software specifically, for its compatibility with UltimateDoomBuilder. This page also provides additional information and links for custom DOOM map making. 
 ---
 
 ### Some Notes:
@@ -28,3 +30,5 @@ Below is a curated list of resources for reference when creating maps in DOOM. T
 - ACS is used to program custom logic and rewards
 
 - GZDOOM is an extension of ZDOOM that was intended for modding specifics. However, this seems to have 'died down' and ZDOOM still stands as the main player
+
+- Map making tools seem to be best supported and made for the Windows operating system. Thus, general advice would be to use Windows for map making and WSL/Linux dual boot OS for everything else
