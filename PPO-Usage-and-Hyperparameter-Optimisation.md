@@ -85,9 +85,17 @@ Next, we must address Clipping, Gamma, Lambda, and KL Target; more explicitly, h
     ## $r_{t}(\theta) = \frac{\pi_{\theta}(a_{t} | s_{t})}{\pi_{\theta_{old}}(a_{t} | s_{t})}$
 
     where:
-    -
-    -
-    -
+    - $r_{t} = 1$ -> No change
+    - $r_{t} > 1$ -> Action is now more likely
+    - $r_{t} < 1$ -> Action is now less likely
+
+    **What does clipping actually do?**:
+
+    - If the policy change is small, learning proceeds normally
+    - If the policy change is too large, the objective is flattened
+    - This prevents excessive updates in a single direction
+
+    In simple terms, PPO refuses to reward updates that change the policy too much, even if the gradient says it may improve performance. 
 
     
 Alongside the hyperparameters described above, PPO also features two other losses within its objective function:
