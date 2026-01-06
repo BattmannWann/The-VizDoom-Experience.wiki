@@ -26,3 +26,7 @@
 ### DOOM Map Making
 
 - [Useful Links and Resources](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/Making-DOOM-Maps)
+
+### Proximal Policy Optimisation (PPO)
+
+- [PPO Hyperparameter Explanations](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/PPO-Usage-and-Hyperparameter-Optimisation)
