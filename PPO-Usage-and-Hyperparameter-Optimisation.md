@@ -1,6 +1,6 @@
 "***PPO is a policy gradients method that makes policy updates using a surrogate loss function to avoid catastrophic drops in performance.***"
     
-**What is a policy?** - "A policy is a set of actions an RL agent can take. In policy gradient methods, generally the agent starts with an initial policy, interacts with the environment. gets a reward, and the policy is improved using that reward Policy gradient algorithms typically have 2 steps. In the first step, transitions are gathered. In the second step, the policy is improved. Herein lies the issues: How much experience should the agent gather before updating the policy? How should it actually update the old policy to the new policy?"
+**What is a policy?** - "A policy is a set of actions an RL agent can take. In policy gradient methods, generally the agent starts with an initial policy, interacts with the environment, gets a reward, and the policy is improved using that reward Policy gradient algorithms typically have 2 steps. In the first step, transitions are gathered. In the second step, the policy is improved. Herein lies the issues: How much experience should the agent gather before updating the policy? How should it actually update the old policy to the new policy?"
 
 "***PPO gathers trajectories as far out as the horizon (n_steps) limits, then performs a SGD update of minibatch size on all of the gathered trajectories for the specified number of epochs***" 
       
