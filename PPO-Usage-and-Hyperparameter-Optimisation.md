@@ -97,11 +97,54 @@ Next, we must address Clipping, Gamma, Lambda, and KL Target; more explicitly, h
 
     In simple terms, PPO refuses to reward updates that change the policy too much, even if the gradient says it may improve performance. 
 
+
+A further important characteristic to discuss is **Reward Discounting**. This is handled by the gamma term ($\gamma$), which specifically determines how much future rewards matter in respect to immediate rewards. We can interpret gamma like so:
+
+- $\gamma \approx 0.99 \rightarrow$ long-term planning
+- $\gamma \approx 0.9 \rightarrow$ short-term optimisation
+
+Gamma is important as it directly shapes the value function, where the value function shapes the advantage, and the advantage shapes the policy gradient. In other words, ***gamma indirectly controls how far the policy wants to move***.
+
+Next is **Lambda ($\lambda$)** which is used in the Generalised Advantage Estimate (GAE). Without going into too much detail, lambda essentially is responsible for the following:
+
+- **High Lambda ($\approx 0.95-1.0$)**: Results in lower bias, higher variance, and more sensitive updates.
+- **Low Lambda ($\approx 0.8$)**: Results in higher bias, lower variance, and more conservative updates
+
+Thus, ***Lambda affects how confident PPO is when adjusting the policy***.  
+
+<br>
+
+**KL Target - The Failsafe Measure**. Simply, this measures how different the new policy is from the old one. PPO tracks the observed KL divergence during training and if KL exceeds a threshold then:
+
+- The learning rate may be reduced
+- Training for that rollout may stop early
+
+However, this is solely a failsafe measure since this is primarily handled by clipping.
+
+<br>
+
+**The Full PPO Objective**: PPO does NOT optimise a single loss but instead optimises the following function:
+
+## $\mathbb{L} = \mathbb{L}^{policy} - c_{1}\mathbb{L}^{value} + c_{2}\mathbb{L}^{entropy}$
     
-Alongside the hyperparameters described above, PPO also features two other losses within its objective function:
+where:
     
-- c1: The value function coefficient
-- c2: The entropy coefficient
+- c1: The value function coefficient; controls how much PPO cares about accurate value prediction. If it is:
+    - **Too Low**: it results in bad advantages and noisy policy updates
+    - **Too High**: policy learning slows and value dominates training 
+
+- c2: The entropy coefficient; encourages randomness when high or determinism when low. PPO includes this to:
+    - Prevent premature convergence
+    - Encourage exploration
+    - Ensure early training gets the most out of its experiences
+    - **Too Small** $\rightarrow$ Policy collapses early and the agent stops exploring
+    - **Too High** $\rightarrow$ Policy never settles and the performance plateaus
+
+<br>
+
+### Overall Summary of PPO Methods
+
+> PPO updates the policy cautiously by comparing it to the previous policy, clipping excessive changes, shaping the learning signal with discounted and smoothed advantages, monitoring policy divergence, and balancing exploitation, value accuracy, and exploration through multiple loss terms. 
 
 ---
 *Quotes taken [from:](https://medium.com/aureliantactics/ppo-hyperparameters-and-ranges-6fc2d29bccbe)*
