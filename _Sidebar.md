@@ -30,3 +30,4 @@
 ### Proximal Policy Optimisation (PPO)
 
 - [PPO Hyperparameter Explanations](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/PPO-Usage-and-Hyperparameter-Optimisation)
+- [Useful Resources](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/PPO-Useful-Links-and-Resources)
