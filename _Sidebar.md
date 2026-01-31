@@ -25,9 +25,11 @@ Introduction: [README.md](https://github.com/BattmannWann/The-VizDoom-Experience
 
 - [Softmax and Cross Entropy in PyTorch](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/The-'Softmax'-and-'Cross-Entropy')
 
-### DOOM Map Making
+### Collective information about DOOM 
 
 - [Useful Links and Resources](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/Making-DOOM-Maps)
+
+- [Things: Enemies and Objects](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/Enemy-and-Thing-Types)
 
 ### Proximal Policy Optimisation (PPO)
 
