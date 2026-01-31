@@ -5,6 +5,8 @@
 
 # Developer Notes
 
+Introduction: [README.md](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/Developer-Notes-README)
+
 ### PyTorch
 
 - [PyTorch Basics](https://github.com/BattmannWann/The-VizDoom-Experience/wiki/PyTorch-Basics)
